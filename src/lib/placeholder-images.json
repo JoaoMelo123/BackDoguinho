@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "happy-dog",
+      "description": "A happy dog playing outdoors, used as a background for the offer pop-up.",
+      "imageUrl": "https://images.unsplash.com/photo-1554830072-52d78d0d4c18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGFwcHklMjBkb2d8ZW58MHx8fHwxNzcxMjAyOTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy dog"
+    }
+  ]
 }
