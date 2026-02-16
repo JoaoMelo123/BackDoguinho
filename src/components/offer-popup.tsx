@@ -45,10 +45,10 @@ export default function OfferPopup({ open, onOpenChange, targetDate }: OfferPopu
           <div className="relative z-10 flex flex-col items-center justify-center h-full text-white text-center p-4 md:p-8 overflow-y-auto">
             <div className="max-w-2xl w-full bg-background/10 backdrop-blur-md rounded-2xl p-6 md:p-10 border border-white/20 shadow-2xl animate-fade-in-down">
               <h1 className="text-4xl md:text-5xl font-black mb-4">
-                Essa é uma oferta apenas para você
+                Não saia ainda!
               </h1>
               <p className="text-lg md:text-xl mb-6">
-                Antes de sair, queremos fazer uma oferta imperdível:
+                Temos uma oferta especial para você:
               </p>
               
               <div className="bg-primary/90 text-primary-foreground p-4 rounded-lg mb-6 border-2 border-accent shadow-lg">
